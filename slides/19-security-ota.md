@@ -348,7 +348,7 @@ Hands-on lab: security and OTA
 - Two tracks: SWUpdate and Mender.
 - SWUpdate track:
   - add `meta-swupdate` on the `wrynose` branch
-  - add a `swupdate-image` recipe and `sw-description`
+  - add an update recipe (`swupdate` class) and `sw-description`
   - build the SWU, inspect it with `cpio -it`, then sign it
 - Mender track:
   - add `meta-mender-core` and `meta-mender-qemu`
