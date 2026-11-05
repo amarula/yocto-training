@@ -77,13 +77,17 @@ src: ./slides/18-build-internals.md
 ---
 
 ---
-src: ./slides/19-license.md
+src: ./slides/19-security-ota.md
 ---
 
 ---
-src: ./slides/20-kas.md
+src: ./slides/20-license.md
 ---
 
 ---
-src: ./slides/21-closing.md
+src: ./slides/21-kas.md
+---
+
+---
+src: ./slides/22-closing.md
 ---
