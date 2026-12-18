@@ -56,8 +56,8 @@ npm run export:png # PNG export
 
 The [`Deploy slides PDF`](.github/workflows/deploy-pdf.yml) GitHub Actions
 workflow exports the presentation to PDF on every pull request and deploys the
-PDF to GitHub Pages when a new tag is pushed (or on a manual run). On a pull
-request the PDF is available as a workflow artifact.
+PDF to GitHub Pages when a new tag is pushed (or on a manual run). The PDF is
+always available as the `yocto-training-slides` workflow artifact.
 
 Enable **Settings → Pages → Build and deployment → Source: GitHub Actions**
 once in the repository settings so the deploy job can publish the PDF.

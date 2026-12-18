@@ -45,7 +45,6 @@ jobs:
           npm run export -- --output dist/slides.pdf
 
       - name: Upload PDF artifact
-        if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v7
         with:
           name: yocto-training-slides
