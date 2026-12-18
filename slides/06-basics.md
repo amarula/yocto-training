@@ -29,7 +29,7 @@ layout: default
 
 ::title::
 
-How to setup environment (1 / 3)
+How to setup environment (1 / 2)
 
 ::body::
 
@@ -45,7 +45,7 @@ layout: default
 
 ::title::
 
-How to setup environment (2 / 3)
+How to setup environment (2 / 2)
 
 ::body::
 
@@ -64,26 +64,6 @@ source openembedded-core/oe-init-build-env build bitbake
 After the file is sourced, you'll land in `[builddir]`. The build directory already contains the basic OpenEmbedded structure. If the build directory is missing, the default build directory is created.
 
 After you source the environment, all the `bitbake*` family commands will be available in the console.
-
----
-layout: default
----
-
-::title::
-
-How setup environment (3 / 3)
-
-::body::
-
-Do you like a toast? Toaster is a graphical web UI that can be used in Yocto. An example to install and launch it:
-
-```bash
-pip3 install --user -r bitbake/toaster-requirements.txt
-source oe-init-build-env
-source toaster start
-```
-
-The Toaster interface is now available on [http://127.0.0.1:8000](http://127.0.0.1:8000).
 
 ---
 layout: default
