@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net" agent="yocto-training" version="24.7.17" type="device">
+  <diagram id="linux-architecture" name="Linux Architecture">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="900" height="560" as="geometry" />
+        </mxCell>
+
+        <mxCell id="user-space" value="User Space" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafe;strokeColor=#8c959f;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="30" y="40" width="840" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="apps" value="User Applications / Tools / Utilities / Services" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="50" y="72" width="800" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="libs" value="Other syscall interface libraries" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="50" y="116" width="340" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="glibc" value="glibc (shared libraries)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="410" y="116" width="440" height="32" as="geometry" />
+        </mxCell>
+
+        <mxCell id="kernel-space" value="Kernel Space" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafe;strokeColor=#8c959f;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="30" y="185" width="840" height="255" as="geometry" />
+        </mxCell>
+        <mxCell id="syscall" value="Kernel System Call Interface" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5d8392;strokeColor=#3f6170;fontSize=15;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="50" y="218" width="800" height="36" as="geometry" />
+        </mxCell>
+
+        <mxCell id="pm" value="Process Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="50" y="272" width="152" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="mm" value="Memory Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="212" y="272" width="152" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="vfs" value="Virtual File System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="374" y="272" width="152" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="net" value="Network Subsystem" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="536" y="272" width="152" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ipc" value="Inter-process communication" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="698" y="272" width="152" height="48" as="geometry" />
+        </mxCell>
+
+        <mxCell id="drivers" value="Device Drivers (as Kernel Modules)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="50" y="338" width="390" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="arch" value="Architecture Dependent Code" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="460" y="338" width="390" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="hardware" value="Hardware" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=16;fontStyle=1;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="250" y="482" width="400" height="46" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-libs" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.5;strokeColor=#4b5563;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.2125;entryY=0;" edge="1" parent="1" source="libs" target="syscall">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-glibc" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.5;strokeColor=#4b5563;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.725;entryY=0;" edge="1" parent="1" source="glibc" target="syscall">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-kernel-hw" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.5;strokeColor=#4b5563;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="kernel-space" target="hardware">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

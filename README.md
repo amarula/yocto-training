@@ -85,7 +85,8 @@ See `labs/README.md` for the exercise index.
 
 - `slides.md` — global frontmatter and chapter includes
 - `slides/NN-*.md` — one file per chapter
-- `public/images/` — images extracted from the original deck
+- `diagrams/` — editable draw.io sources for the diagrams; see [`diagrams/README.md`](diagrams/README.md)
+- `public/images/` — images and exported diagrams used by the slides
 - `source/Yocto Training.odp` — original presentation kept as reference
 - `slidev-theme-amarula/` — Amarula Solutions Slidev theme (git submodule)
 - `labs/` — hands-on KAS project and exercises; see `labs/README.md`

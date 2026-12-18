@@ -1,0 +1,137 @@
+<mxfile host="app.diagrams.net" agent="yocto-training" version="24.7.17" type="device">
+  <diagram id="linux-kernel" name="Linux Kernel Architecture">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="920" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="920" height="560" as="geometry" />
+        </mxCell>
+
+        <mxCell id="app1" value="Application 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="120" y="20" width="180" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="app2" value="Application 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="320" y="20" width="180" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="appdots" value="..." style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontColor=#1f2933;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="520" y="20" width="80" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="appn" value="Application n" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="620" y="20" width="180" height="36" as="geometry" />
+        </mxCell>
+
+        <mxCell id="kernel" value="Kernel" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafe;strokeColor=#8c959f;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="840" height="205" as="geometry" />
+        </mxCell>
+        <mxCell id="k-pm" value="Process Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="60" y="114" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-mm" value="Memory Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="263" y="114" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-bio" value="Block I/O" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="466" y="114" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-vfs" value="VFS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="669" y="114" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-net" value="Networking" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="60" y="162" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-ipc" value="IPC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="263" y="162" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-sec" value="Security" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="466" y="162" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-crypto" value="Crypto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="669" y="162" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-drm" value="DRM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="60" y="210" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-alsa" value="ALSA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="263" y="210" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-usb" value="USB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="466" y="210" width="191" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="k-more" value="..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f6;strokeColor=#7b8794;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="669" y="210" width="191" height="38" as="geometry" />
+        </mxCell>
+
+        <mxCell id="drivers" value="Device drivers" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafe;strokeColor=#8c959f;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="610" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="d-char" value="char" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="60" y="332" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-block" value="block" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="205" y="332" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-eth" value="ethernet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="350" y="332" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-wifi" value="wifi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="495" y="332" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-fs" value="filesystem" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="60" y="378" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-input" value="input" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="205" y="378" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-iio" value="iio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="350" y="378" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-usb" value="usb" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="495" y="378" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-fb" value="framebuffer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="60" y="424" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-plat" value="platform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="205" y="424" width="135" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="d-drm" value="drm" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="350" y="424" width="135" height="34" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arch" value="arch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafe;strokeColor=#8c959f;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="670" y="300" width="210" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="a-m1" value="machine 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="695" y="332" width="160" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="a-m2" value="machine 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=13;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="695" y="378" width="160" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="a-more" value="..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4b5563;fontSize=14;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="695" y="424" width="160" height="34" as="geometry" />
+        </mxCell>
+
+        <mxCell id="hardware" value="Hardware" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=16;fontStyle=1;fontColor=#1f2933;" vertex="1" parent="1">
+          <mxGeometry x="160" y="500" width="640" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e-app1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.5;strokeColor=#4b5563;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.2024;entryY=0;" edge="1" parent="1" source="app1" target="kernel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-app2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.5;strokeColor=#4b5563;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.4405;entryY=0;" edge="1" parent="1" source="app2" target="kernel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-appn" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.5;strokeColor=#4b5563;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.7976;entryY=0;" edge="1" parent="1" source="appn" target="kernel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-drivers-hw" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.5;strokeColor=#4b5563;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.2891;entryY=0;" edge="1" parent="1" source="drivers" target="hardware">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-arch-hw" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=1.5;strokeColor=#4b5563;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.9609;entryY=0;" edge="1" parent="1" source="arch" target="hardware">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

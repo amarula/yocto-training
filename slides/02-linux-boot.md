@@ -8,7 +8,7 @@ Linux Operating System architecture
 
 ::body::
 
-<img src="/images/linux-architecture.png" class="max-h-96 mx-auto" alt="Linux architecture" />
+<img src="/images/linux-architecture.svg" class="max-h-96 mx-auto" alt="Linux architecture" />
 
 ---
 layout: center
@@ -162,7 +162,7 @@ Linux kernel
 
 ::body::
 
-<img src="/images/linux-kernel.png" class="max-h-96 mx-auto" alt="Linux kernel architecture" />
+<img src="/images/linux-kernel.svg" class="max-h-96 mx-auto" alt="Linux kernel architecture" />
 
 ---
 layout: default
@@ -174,7 +174,7 @@ Linux Source code structures
 
 ::body::
 
-<img src="/images/linux-source-tree.png" class="max-h-96 mx-auto" alt="Linux source tree" />
+<img src="/images/linux-source-tree.svg" class="max-h-96 mx-auto" alt="Linux source tree" />
 
 ---
 layout: default
