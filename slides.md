@@ -5,6 +5,8 @@ author: "Michael Trimarchi"
 event: "Yocto Training"
 colorSchema: both
 highlighter: shiki
+selectable: true
+codeCopy: true
 src: ./slides/01-course.md
 ---
 

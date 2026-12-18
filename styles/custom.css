@@ -14,3 +14,44 @@ html:root {
   --slidev-code-font-size: 9px;
   --slidev-code-line-height: 13px;
 }
+
+/*
+ * Make the code-block copy button always visible and easy to click.
+ * Slidev only shows it faintly on hover by default.
+ */
+.slidev-code-wrapper .slidev-code-copy {
+  opacity: 0.75 !important;
+  margin: 4px;
+  border-radius: 4px;
+  border: 1px solid rgb(128 128 128 / 0.45);
+  background-color: rgb(255 255 255 / 0.85);
+  color: #374151;
+}
+
+.slidev-code-wrapper .slidev-code-copy:hover,
+.slidev-code-wrapper .slidev-code-copy:focus-visible {
+  opacity: 1 !important;
+  background-color: #ffffff;
+}
+
+html.dark .slidev-code-wrapper .slidev-code-copy {
+  border-color: rgb(200 200 200 / 0.35);
+  background-color: rgb(30 30 30 / 0.85);
+  color: #e5e7eb;
+}
+
+html.dark .slidev-code-wrapper .slidev-code-copy:hover,
+html.dark .slidev-code-wrapper .slidev-code-copy:focus-visible {
+  background-color: #1e1e1e;
+}
+
+/* Do not show the copy button in exported PDFs or printed handouts. */
+#print-container .slidev-code-copy {
+  display: none !important;
+}
+
+@media print {
+  .slidev-code-copy {
+    display: none !important;
+  }
+}
