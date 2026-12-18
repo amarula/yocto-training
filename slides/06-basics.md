@@ -86,10 +86,11 @@ tree -L 1
 └── tmp
 ```
 
-- `buildhistory`: records information about the contents of each package and image and commits that information to a local Git repository
-- `sstate-cache`: stores build information for all the builds, and is used to fast-rebuild or easily rebuild images.
+- `buildhistory`: records the contents of packages and images in a local Git repository.
+- `sstate-cache`: shared state cache used to speed up rebuilds.
 - `tmp`: all build system output.
-- `conf`: holds your build configuration files, including the meta-layers you need and all machine configurations.
+- `conf`: build configuration files, including layers and machine configurations.
+- `downloads`: fetched source archives and Git mirrors, reused across builds.
 - `cache`: contains BitBake hashing and internal databases.
 
 ---
