@@ -71,7 +71,7 @@ U-Boot is both a first-stage and second-stage bootloader. It is loaded by the sy
 - First stage boot is called SPL
 - Second stage boot is called U-BOOT
 
-U-BOOT supports booting to Linux from first stage boot using Falcon mode.
+In Falcon mode, the SPL loads and boots the Linux kernel directly (with its DTB and optional initrd), bypassing U-Boot proper.
 
 ---
 layout: default
@@ -109,6 +109,7 @@ U-BOOT booting
 | U-Boot | POR → BROM → U-Boot → Kernel/DTB |
 | SoC loader | POR → BROM → SoC Loader → U-Boot → Kernel/DTB |
 | SPL | POR → BROM → SPL → U-Boot proper → Kernel/DTB |
+| Falcon | POR → BROM → SPL → Kernel/DTB |
 | TPL | POR → BROM → TPL → SPL → U-Boot proper → Kernel/DTB |
 
 ---
@@ -128,6 +129,7 @@ flowchart LR
     POR([POR]) --> SPL[SPL / TPL]
     SPL --> INITF["board_init_f<br/>malloc, debug_uart,<br/>clk, pinctrl, pmic, dram"]
     INITF -. optional .-> ATF["(a) / ATF / OP-TEE"]
+    INITF --> FALCON{"falcon?"}
   end
   subgraph B["U-Boot proper"]
     direction TD
@@ -138,15 +140,16 @@ flowchart LR
   end
   subgraph C["Boot paths"]
     direction TD
-    FALCON{"falcon?"}
-    FALCON -- yes --> LINUX[Boot Linux]
-    FALCON -- no --> AUTO{"autoboot?"}
-    AUTO -- yes --> LINUX
-    AUTO -- no --> SHELL[U-Boot Shell]
+    LINUX[Boot Linux]
+    AUTO{"autoboot?"}
+    SHELL[U-Boot Shell]
   end
-  INITF --> PROPER
+  FALCON -- "yes: boot kernel directly" --> LINUX
+  FALCON -- no --> PROPER
   ATF --> PROPER
-  BOOTDEV --> FALCON
+  BOOTDEV --> AUTO
+  AUTO -- yes --> LINUX
+  AUTO -- no --> SHELL
 ```
 
 ---
